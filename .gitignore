@@ -1,0 +1,34 @@
+# Entornos
+venv/
+.venv/
+~/.venvs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secretos / configuración local
+*.env
+.env
+
+# Artefactos grandes / generados por RAG
+models/
+chroma/
+nltk_data/
+out/
+
+# Resultados/archivos de ejemplo/descargas pesadas
+data/raw/
+data/tmp/
+downloads/
+
+# Secretos local HuggingFace
+models/huggingface/token
